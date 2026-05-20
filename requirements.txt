@@ -1,0 +1,13 @@
+numpy>=1.23,<2.0
+pandas>=1.5
+matplotlib>=3.6
+scikit-learn>=1.2
+pillow>=9.5
+opencv-python>=4.8
+tqdm
+
+# Deep learning (CPU-only, stable)
+torch
+torchvision
+
+mlflow
